@@ -21,7 +21,7 @@ Research passives affect your whole side and are separate from each Pokémon's o
 | War | Mega Stones | Home Ground | Squads move faster near your buildings and captured points |
 | War | Mega Stones | Veteran Squads | Squads get small bonuses after enough kills |
 
-Costs follow the decided rule: plain number boosts cost Stones; ability-type passives cost Mega Stones. Which side each one falls on is Claude's call; check it.
+Costs follow the decided rule: plain number boosts cost Stones; ability-type passives cost Mega Stones.
 
 **General upgrade tree (approved).** The research passives above sit in three lines, in the same tree shape as the class upgrades, with one pick-one choice per line.
 
