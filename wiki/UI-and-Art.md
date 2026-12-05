@@ -2,6 +2,8 @@
 
 The UI should be easy to use and structured like real RTS games, in a pixel Pokémon style.
 
+**View (decided):** an isometric view with height (cliffs, plateaus and ramps), like StarCraft 1. It was chosen after testing several views in the art test repo, [pokewar-art-test](https://github.com/Thunderman48/pokewar-art-test).
+
 - **Platform:** a web game on GitHub Pages that works on PC and mobile. Tech note: GitHub Pages only hosts static files, so multiplayer between two computers needs peer-to-peer (WebRTC) or a separate server.
 - **Not Claude style.** Don't use Claude's own default UI look.
 - **Easy to use,** with a structure similar to real RTS games (e.g. StarCraft and Warcraft).
